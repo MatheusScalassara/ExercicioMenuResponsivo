@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Responsivo com Tema Escuro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="tema-claro">
+    <header>
+        <div class="logotipo">Bem-Vindo ao Site</div>
+        <nav class="menu">
+            <ul>
+                <li>
+                    <a href="#" class="link-navegacao">
+                        <i class="fas fa-sign-in-alt icone-login"></i>
+                        <span class="texto-login">Login</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="link-navegacao">
+                        <i class="fas fa-search icone-pesquisa"></i>
+                        <span class="texto-pesquisa">Pesquisa</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <button id="alterar-tema" aria-label="Alterar tema">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main class="conteudo-principal">
+        <section class="secao-informacao">
+            <img src="Imagens/fundo-tecnologia-conexão.jpg" alt="Fundo" class="imagem">
+            <div class="texto">
+                <h1>Bem-Vindo à Nossa Plataforma!</h1>
+                <p>
+                  Aqui você pode utilizar o menu hamburguer e dark mode
+                </p>
+                <p>
+                    Os recursos estão no menu acima.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
